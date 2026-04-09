@@ -52,14 +52,6 @@ Atuo com projetos estratégicos em tecnologia, com experiência em:
 - Tecnólogo em Análise e Desenvolvimento de Sistemas
 - MBA em Cloud Computing
 
-## O que você vai encontrar por aqui
-
-- projetos técnicos
-- estudos e experimentos com foco em cloud e backend
-- desafios práticos
-- soluções voltadas a organização, integração e boas práticas
-- evolução contínua na engenharia de software
-
 ## GitHub Stats
 
 ![Jheniffer's GitHub stats](https://github-readme-stats.vercel.app/api?username=jheniffercaroline&show_icons=true&theme=transparent&title_color=E8A0BF&text_color=7A6C8F&icon_color=AEC6F5&border_color=F3D1DC)
